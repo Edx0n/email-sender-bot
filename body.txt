@@ -1,0 +1,6 @@
+Hello,
+
+This is a test email sent by the EmailSenderBot console app.
+
+Regards,
+Edson

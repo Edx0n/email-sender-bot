@@ -1,0 +1,9 @@
+.codex/
+.tmp/
+.vs/
+**/bin/
+**/obj/
+*.suo
+*.user
+.env
+.env.*

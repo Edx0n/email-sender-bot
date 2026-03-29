@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EmailSenderBot/EmailSenderBot.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EmailSenderBot.Tests/EmailSenderBot.Tests.csproj" />
+  </Folder>
+</Solution>
